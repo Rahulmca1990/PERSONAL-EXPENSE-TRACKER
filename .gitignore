@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# SQLite database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Virtual environment
+.venv/
+
+# Generated reports
+*.xlsx
